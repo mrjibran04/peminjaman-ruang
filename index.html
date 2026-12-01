@@ -73,3 +73,76 @@
   </main>
 </body>
 </html>
+
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Form Peminjaman</title>
+</head>
+<body>
+  <h2>Form Peminjaman Barang / Ruangan</h2>
+  <form action="validasi.html" method="get">
+    <label for="nama">Nama Peminjam:</label><br>
+    <input type="text" id="nama" name="nama" required><br><br>
+
+    <label for="item">Barang / Ruangan:</label><br>
+    <select id="item" name="item">
+      <option value="Proyektor Epson">Proyektor Epson</option>
+      <option value="Lab Komputer 1">Lab Komputer 1</option>
+      <option value="Ruang Rapat">Ruang Rapat</option>
+    </select><br><br>
+
+    <label for="tanggal">Tanggal Pinjam:</label><br>
+    <input type="date" id="tanggal" name="tanggal" required><br><br>
+
+    <label for="jam_mulai">Jam Mulai:</label><br>
+    <input type="time" id="jam_mulai" name="jam_mulai" required><br><br>
+
+    <label for="jam_selesai">Jam Selesai:</label><br>
+    <input type="time" id="jam_selesai" name="jam_selesai" required><br><br>
+
+    <button type="submit">Ajukan Peminjaman</button>
+    <a href="index.html">Kembali</a>
+  </form>
+</body>
+</html>
+
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Validasi Jadwal</title>
+</head>
+<body>
+  <h2>Validasi Ketersediaan Jadwal</h2>
+  <p>Daftar jadwal yang sudah terpakai:</p>
+
+  <table border="1" cellpadding="8" cellspacing="0">
+    <thead>
+      <tr>
+        <th>Barang / Ruangan</th>
+        <th>Tanggal</th>
+        <th>Waktu</th>
+        <th>Status</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Proyektor Epson</td>
+        <td>2026-12-01</td>
+        <td>09:00 - 11:00</td>
+        <td>Terpakai</td>
+      </tr>
+      <tr>
+        <td>Lab Komputer 1</td>
+        <td>2026-12-01</td>
+        <td>13:00 - 15:00</td>
+        <td>Tersedia</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <br>
+  <a href="notifikasi.html"><button type="button">Konfirmasi Validasi</button></a>
+  <a href="booking.html">Ubah Jadwal</a>
+</body>
+</html>
