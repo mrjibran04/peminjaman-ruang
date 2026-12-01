@@ -6,4 +6,4 @@ Proyek pembelajaran Rekayasa Perangkat Lunak.
 - Pemeriksaan jadwal
 - Melihat status pengajuan
 ## Developer
-Nama: M.Rafael jibran
+Nama: M.Rafael
